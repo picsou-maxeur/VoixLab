@@ -1,0 +1,24 @@
+# Compilation (CMake / Visual Studio)
+build/
+out/
+cmake-build-*/
+.vs/
+*.user
+*.vcxproj*
+*.sln
+CMakeSettings.json
+CMakeUserPresets.json
+
+# Binaires et paquets (ils vont dans les Releases, pas dans le dépôt)
+*.exe
+*.zip
+*.obj
+*.o
+*.pdb
+*.ilk
+
+# Éditeurs / système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
